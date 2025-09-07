@@ -4,9 +4,9 @@
 
 - README等余計な履歴をリモートで作らないよう注意（履歴に齟齬が生じてエラーになるため）
 
-```bash
+```sh
 git init
-git remote add origin [remote REPO URL]
+git remote add origin <REMOTE REPO URL>
 git add .
 git commit -m "FirstCommit"
 git push origin main
@@ -14,14 +14,14 @@ git push origin main
 
 ## 通常コマンド
 
-```bash
-git clone [repo URL]
-git switch [branch]
-git switch -c [new branch]
+```sh
+git clone <REPO URL>
+git switch <Branch>
+git switch -c <New Branch>
 git rebase
 git add
-git commit -m [commit message]
-git push origin [remote branch]
+git commit -m <Commit Message>
+git push origin <Remote Branch>
 git pull
 git rebase
 ```
@@ -37,13 +37,26 @@ git remote show origin
 git remote get-url origin
 ```
 
+## gitignoreについて
+
+そもそもディレクトリ単体の追跡はしない（空DIRは追跡対象外）
+
+```sh
+# .gitignoreが置かれたディレクトリ内のfileを除外
+/file
+# ディレクトリ配下（のすべてのパスを）除外する
+directory/ 
+# インデックスからのみファイルを削除する（追跡対象からはずす）
+git rm --cached <FILE NAME>
+```
+
 ## エラーあるある
 
 ### リモートにpushした時に認証エラー（パスワード認証は不可）
 
 認証については大人しく公開鍵認証に切り替えるのが良い。
 
-```bash
+```sh
 # 鍵作成
 ssh-keygen -t ed25519 -C "your-email@example.com"
 # 公開鍵確認：中身をGitHub Settings → SSH and GPG keys → New SSH keyに追加

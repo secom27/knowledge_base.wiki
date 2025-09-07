@@ -13,13 +13,18 @@
 pip3 install streamlit
 ```
 
-# requirements.txtについて
+## LocalServer起動
+
+```sh
+streamlit run [pyfile]
+```
+
+## requirements.txtについて
 
 - 利用している外部ライブラリを記述するファイル
 - streamlit, numpy, pandasなど
 
 ```bash
 # streamlitのバージョンを知りたい場合
-pip freeze | grep streamlit
-# streamlit==1.49.1
+pip freeze | grep streamlit # streamlit==1.49.1など表示される
 ```
