@@ -1,6 +1,4 @@
-# Git
-
-## ローカルで初期化する場合
+# ローカルで初期化する場合
 
 - README等余計な履歴をリモートで作らないよう注意（履歴に齟齬が生じてエラーになるため）
 
@@ -12,7 +10,7 @@ git commit -m "FirstCommit"
 git push origin main
 ```
 
-## 通常コマンド
+# 通常コマンド
 
 ```sh
 git clone <REPO URL>
@@ -26,7 +24,7 @@ git pull
 git rebase
 ```
 
-## 設定確認
+# 設定確認
 
 ```sh
 # すべてのGit設定を表示
@@ -37,7 +35,7 @@ git remote show origin
 git remote get-url origin
 ```
 
-## gitignoreについて
+# gitignoreについて
 
 そもそもディレクトリ単体の追跡はしない（空DIRは追跡対象外）
 
@@ -50,9 +48,9 @@ directory/
 git rm --cached <FILE NAME>
 ```
 
-## エラーあるある
+# エラーあるある
 
-### リモートにpushした時に認証エラー（パスワード認証は不可）
+## リモートにpushした時に認証エラー（パスワード認証は不可）
 
 認証については大人しく公開鍵認証に切り替えるのが良い。
 
@@ -67,9 +65,9 @@ git remote set-url origin git@github.com:username/repository
 git remote -v
 ```
 
-### リモートとローカルで無関係にリポジトリを切った場合のpushエラー
+## リモートとローカルで無関係にリポジトリを切った場合のpushエラー
 
-#### 何が起こったか
+### 何が起こったか
 
 - リモートでREADME.md等作成すると以下のように履歴に齟齬が生じて上手くいかない。
 
@@ -77,7 +75,7 @@ git remote -v
 2. リモート: GitHubでリポジトリを作成時に README.md が自動生成された
 3. 結果: 共通の祖先コミットがない「無関係な履歴」が存在
 
-#### 解決策
+### 解決策
 
 ```sh
 # 両方の履歴を統合する

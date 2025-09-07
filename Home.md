@@ -1,1 +1,2 @@
-Welcome to the knowledge_base wiki!
+あらゆるジャンルのナレッジをため込んでます。
+日々追加していき、たまに整理します。

@@ -1,11 +1,9 @@
-# Streamlit
-
 [Streamlit公式](https://streamlit.io/)
 
 - 非常に簡単にappを作成できるマイクロWebフレームワーク
 - ライブラリも充実している。
 
-## インストール手順
+# インストール手順
 
 - Pythonが入っているならpipコマンドでインストール可能
 
@@ -13,13 +11,13 @@
 pip3 install streamlit
 ```
 
-## LocalServer起動
+# LocalServer起動
 
 ```sh
 streamlit run [pyfile]
 ```
 
-## requirements.txtについて
+# requirements.txtについて
 
 - 利用している外部ライブラリを記述するファイル
 - streamlit, numpy, pandasなど
